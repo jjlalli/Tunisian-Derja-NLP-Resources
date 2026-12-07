@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Corrections are as valuable as additions. If a number is overstated or a link
-        has died, the map is worse than useless — it's misleading. Please tell me.
+        If a number is overstated or a link has died, the entry misleads anyone who
+        relies on it until it is fixed. Please tell me.
 
   - type: input
     id: entry

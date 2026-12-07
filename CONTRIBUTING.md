@@ -1,16 +1,16 @@
 # Contributing
 
-This is a living inventory of Tunisian Arabic (`aeb`) NLP resources. Additions and corrections are welcome.
+This is an inventory of Tunisian Arabic (`aeb`) NLP resources. Additions and corrections are welcome.
 
 ## How to add a resource
 
-1. Pick the right file: text datasets/lexicons/benchmarks → `README.md`; speech → `SPEECH.md`; models → `MODELS.md`; people/labs/orgs → `PEOPLE.md`. If it exists but can't be downloaded, keep it in the list with an honest access tag (`[paywalled]`, `[on request]`, or `[paper only]`) and link the official access route.
+1. Pick the right file: text datasets/lexicons/benchmarks → `README.md`; speech → `SPEECH.md`; models → `MODELS.md`; people/labs/orgs → `PEOPLE.md`. If it exists but can't be downloaded, keep it in the list with the access tag that fits (`[paywalled]`, `[on request]`, or `[paper only]`) and link the official access route.
 2. Use the existing entry format:
    - A heading with a markdown link to the canonical source (GitHub / HuggingFace / paper / repo).
    - Bullets: type, year, creators, size, one-to-three-line description.
-   - An access tag: `[open]`, `[gated]`, `[on request]`, `[paywalled]`, or `[paper only]`.
+   - An access tag: `[open]`, `[gated]`, `[on request]`, `[paywalled]`, `[paper only]`, or `[commercial]`.
    - A paper link if there is one.
-3. Only link URLs you have actually verified. Do not invent links.
+3. Only add links you have opened yourself.
 4. If a resource is pan-Arabic or Maghrebi and includes Tunisian only as one part, say so and describe the Tunisian portion.
 
 ## Verification standard

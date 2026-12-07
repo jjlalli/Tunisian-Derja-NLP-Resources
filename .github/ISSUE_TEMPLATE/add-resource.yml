@@ -1,13 +1,13 @@
 name: Add a resource
-description: Suggest a dataset, model, corpus, lexicon, benchmark, paper, or person/lab to add to the map.
+description: Suggest a dataset, model, corpus, lexicon, benchmark, paper, or person/lab to add to the inventory.
 title: "[add] "
 labels: ["addition"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for adding to the map. You do not need to write the entry yourself —
-        paste the link and whatever you know, and I will format and verify it.
+        Thank you for adding to the inventory. You do not need to write the entry yourself.
+        Paste the link and whatever you know, and I will format and verify it.
 
   - type: input
     id: link
@@ -38,13 +38,14 @@ body:
     id: access
     attributes:
       label: How do you get it?
-      description: Resources that exist but can't be downloaded still belong here — they just get an honest tag.
+      description: Resources that exist but can't be downloaded still belong here, with the access tag that fits.
       options:
-        - open — freely downloadable, no login
-        - gated — needs the owner's approval
-        - on request — contact the authors
-        - paywalled — publisher or LDC fee
-        - paper only — described in a paper, no data found
+        - 'open: freely downloadable, no login'
+        - 'gated: needs the owner''s approval'
+        - 'on request: contact the authors'
+        - 'paywalled: publisher or LDC fee'
+        - 'paper only: described in a paper, no data found'
+        - 'commercial: a paid product'
         - not sure
     validations:
       required: true
@@ -66,8 +67,8 @@ body:
     attributes:
       label: If it's pan-Arabic or Maghrebi, what's the Tunisian part?
       description: |
-        Multi-dialect resources are welcome. The map just records the Tunisian portion
-        honestly rather than counting the whole thing as Tunisian.
+        Multi-dialect resources are welcome. The inventory records the Tunisian portion
+        instead of counting the whole thing as Tunisian.
       placeholder: e.g. Tunisian is 1 of 13 dialects; 200 clips in the test split
     validations:
       required: false

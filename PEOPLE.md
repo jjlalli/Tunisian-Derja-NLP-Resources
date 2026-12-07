@@ -1,6 +1,6 @@
 # People, Labs, and Organizations in Tunisian NLP
 
-Researchers, groups, and companies active in Tunisian Arabic (`aeb`) NLP and speech. Useful for finding collaborators, reviewers, and the origin of most resources in this list.
+Researchers, groups, and companies active in Tunisian Arabic (`aeb`) NLP and speech. Useful for finding who made the resources in this list and who works on what.
 
 ## Contents
 
@@ -14,16 +14,16 @@ Researchers, groups, and companies active in Tunisian Arabic (`aeb`) NLP and spe
 ## Researchers
 
 ### [Lamia Hadrich Belguith](https://sites.google.com/site/lamiahadrich/)
-Professor of Computer Science, FSEGS, Univ. of Sfax; heads the ANLP Research Group (MIRACL) — the group behind the largest share of entries in this inventory. Senior author on much of the morphology, CODA, STAC, POS, and treebank work.
+Professor of Computer Science, FSEGS, Univ. of Sfax; heads the ANLP Research Group (MIRACL), which produced many of the resources in this inventory. Senior author on much of the morphology, CODA, STAC, POS, and treebank work.
 
 ### [Inès Zribi](https://sites.google.com/site/ineszribi/)
-ANLP-RG (MIRACL) member; PhD FSEGS Sfax; now maître-assistant at ISI Mahdia, Univ. of Monastir (per her page). Foundational Tunisian morphology: morphological analysis and disambiguation, CODA-TUN orthography, the STAC spoken corpus, sentence-boundary detection.
+ANLP-RG (MIRACL) member; PhD FSEGS Sfax; now maître-assistant at ISI Mahdia, Univ. of Monastir (per her page). Tunisian morphology and related work: morphological analysis and disambiguation, CODA-TUN orthography, the STAC spoken corpus, sentence-boundary detection.
 
 ### [Abir Masmoudi](https://aclanthology.org/people/abir-masmoudi/)
 MIRACL, Univ. of Sfax (per the TARIC paper). Tunisian ASR resources: TARIC railway corpus and phonetic dictionary; Tunisian diacritisation and language modelling (RANLP 2019); Arabizi transliteration (TALLIP 2019).
 
 ### [Fethi Bougares](https://www.linkedin.com/in/fethi-bougares/)
-Elyadata; formerly LIUM, Le Mans University. Prolific in Tunisian speech and NLP: TSAC sentiment corpus, TunArTTS, TEDxTN, TARIC-SLU, SLURP-TN, sub-dialect ID. [ACL Anthology](https://aclanthology.org/people/fethi-bougares/).
+Elyadata; formerly LIUM, Le Mans University. Tunisian speech and NLP work: TSAC sentiment corpus, TunArTTS, TEDxTN, TARIC-SLU, SLURP-TN, sub-dialect ID. [ACL Anthology](https://aclanthology.org/people/fethi-bougares/).
 
 ### [Salima Mdhaffar](https://aclanthology.org/people/salima-mdhaffar/)
 LIA, Avignon. TARIC-SLU, SLURP-TN, TEDxTN, speech-encoder analyses for Tunisian.
@@ -59,7 +59,7 @@ Tunisian sub-dialect identification (Tunis/Sfax/Sousse/Tataouine); Tunisian↔MS
 Creators of the Tunisian Arabic Corpus (tunisiya.org, begun 2010) and its rule-based morphological parser.
 
 ### [Muhammad Abdul-Mageed](https://mageed.arts.ubc.ca/)
-UBC, Deep Learning & NLP Lab. Organizes the NADI shared tasks (which include Tunisia) and leads pan-Arabic dialect models (ARBERT/MARBERT). Not a Tunisian-only researcher, but central to the shared-task infrastructure Tunisian work uses.
+UBC, Deep Learning & NLP Lab. Organizes the NADI shared tasks (which include Tunisia) and leads pan-Arabic dialect models (ARBERT/MARBERT). Works on Arabic broadly rather than on Tunisian alone; Tunisian work uses this shared-task infrastructure.
 
 ### [Arij Riabi](https://arijrb.github.io/)
 Inria ALMAnaCH, Paris (PhD 2025). North-African Arabizi (NArabizi) parsing/POS and code-switching; the NArabizi treebank (Seddah et al., 2020) she extended is the one used to bootstrap the Tunisian UD treebank.
@@ -72,10 +72,10 @@ Algiers (ESI on the linked record; ENS Bouzaréah on others). Lead author of the
 ## Labs
 
 ### [ANLP Research Group (ANLP-RG), MIRACL Lab, Univ. of Sfax](https://sites.google.com/site/anlprg/)
-The group behind the largest share of entries in this inventory — morphology, CODA, STAC, POS, sentiment (TSAC), segmentation, treebank. Created 2000 at FSEGS. [Corpora page](https://sites.google.com/site/anlprg/corpora-corpus).
+Many entries in this inventory come from this group, covering morphology, CODA, STAC, POS, sentiment (TSAC), segmentation, and the treebank. Created 2000 at FSEGS. [Corpora page](https://sites.google.com/site/anlprg/corpora-corpus).
 
 ### REGIM Lab (Research Groups on Intelligent Machines), Univ. of Sfax
-Home of the aeb-WordNet effort (Karmani, Soussou, Alimi). ⚠️ The lab's former domain regim.org now redirects to a spam site and has been unlinked; see [NadiaBMKarmani on GitHub](https://github.com/NadiaBMKarmani) for the resources.
+Home of the aeb-WordNet effort (Karmani, Soussou, Alimi). The lab's former domain regim.org now redirects to a spam site and has been unlinked; see [NadiaBMKarmani on GitHub](https://github.com/NadiaBMKarmani) for the resources.
 
 ### [LIA, Avignon Université](https://lia.univ-avignon.fr/en)
 Via Estève/Mdhaffar, a major contributor to recent Tunisian speech corpora and systems.
@@ -94,7 +94,7 @@ Tunisian NLP startup; Ahmed Nouisser (CEO) and Hatem Haddad (co-founder, CTO). R
 Founded 2014; offices include Tunis, London and Paris; acquired by BioNTech (2023). Partnered with iCompass to open-source TunBERT.
 
 ### [Elyadata](https://github.com/elyadata)
-AI/data engineering company with offices in Tunis and Paris (Fethi Bougares). Released TunArTTS, TARIC-SLU, SLURP-TN; TEDxTN and TuniFra are published under Bougares' personal HF account. [HuggingFace](https://huggingface.co/Elyadata).
+AI/data engineering company with offices in Tunis and Paris (Fethi Bougares). Released TunArTTS, TARIC-SLU, SLURP-TN; TEDxTN and TuniFra are published under Bougares' personal HF account. [Hugging Face](https://huggingface.co/Elyadata).
 
 ### [Ramitechs](http://www.ramitechs.com/)
 Commercial data/annotation vendor offering Arabic (incl. Tunisian) parallel corpora, speech-to-text corpora and sentiment/morphological lexicons via a linguist network; the site's contact details point to a US base, with a Tunisian university among its listed clients.
@@ -103,10 +103,10 @@ Commercial data/annotation vendor offering Arabic (incl. Tunisian) parallel corp
 French software company; its LinTO project released large open Tunisian ASR datasets and models, plus the Labess Tunisian Derja LLM, TunisianMMLU, and the FineWeb2 Tunisian split.
 
 ### [Tunisia.AI (tunis-ai)](https://huggingface.co/tunis-ai)
-Community/organization curating Tunisian models and datasets on HuggingFace (TunSwitch mirror, MADAR-TUN, Derja↔MSA parallel corpora).
+Community/organization curating Tunisian models and datasets on Hugging Face (TunSwitch mirror, MADAR-TUN, Derja↔MSA parallel corpora).
 
 ### [ESPRIT School of Engineering](https://huggingface.co/ESPRIT-Group)
-Tunis engineering school; released the ESPRIT-Derja instruct LLMs (Qwen3-based); the ESPRIT-Derja-Instruct dataset is announced but not yet public (Mourad Zerai).
+Tunis engineering school; Mourad Zerai's team released the ESPRIT-Derja instruct LLMs (Qwen3-based). The ESPRIT-Derja-Instruct dataset is announced but not yet public.
 
 ### AI4D African Language Program / Knowledge 4 All Foundation
 Funder/program behind the [Tunisian Arabizi database project](https://k4all.org/project/database-tunisian-arabizi/) that produced TUNIZI (with iCompass: Chayma Fourati, Hatem Haddad, Malek Naski).
@@ -115,12 +115,12 @@ Funder/program behind the [Tunisian Arabizi database project](https://k4all.org/
 
 ## Tools and toolkits
 
-General Arabic toolkits with **no dedicated Tunisian model**, but routinely used on Tunisian text via MSA/Egyptian models:
+General Arabic toolkits with no dedicated Tunisian model, often used on Tunisian text:
 
-- [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) — Python toolkit (preprocessing, morphology, dialect ID, NER, sentiment). Databases are MSA and Egyptian.
-- [Camelira](https://camelira.camel-lab.com/) — web morphological disambiguator (MSA, Egyptian, Gulf, Levantine — no Tunisian).
-- [Farasa](https://farasa.qcri.org/) — segmenter/POS/diacritizer/NER; general Arabic. Python port: [farasapy](https://github.com/MagedSaeed/farasapy).
-- [ADIDA](https://adida.abudhabi.nyu.edu/) — web dialect-ID demo covering 25 cities including Tunis and Sfax (MADAR system).
-- [ADAM](https://github.com/WaelSalloum/adam) — rule-based dialectal morphological analyzer (Levantine/Egyptian/Iraqi/Gulf); adapted in Tunisian work.
+- [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools): Python toolkit (preprocessing, morphology, dialect ID, NER, sentiment). Databases are MSA and Egyptian.
+- [Camelira](https://camelira.camel-lab.com/): web morphological disambiguator (MSA, Egyptian, Gulf, Levantine; no Tunisian).
+- [Farasa](https://farasa.qcri.org/): segmenter/POS/diacritizer/NER; general Arabic. Python port: [farasapy](https://github.com/MagedSaeed/farasapy).
+- [ADIDA](https://adida.abudhabi.nyu.edu/): web dialect-ID demo covering 25 cities including Tunis and Sfax (MADAR system).
+- [ADAM](https://github.com/WaelSalloum/adam): rule-based dialectal morphological analyzer (Levantine/Egyptian/Iraqi/Gulf); adapted in Tunisian work.
 
 Tunisian-specific tools are listed with their datasets in [README.md](README.md) (TArC multi-task tool, Karmani analyzer/lexicon) and [MODELS.md](MODELS.md) (TunBERT).
